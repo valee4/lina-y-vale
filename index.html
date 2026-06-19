@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️ vale & Lina ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to bottom,#000,#120000,#250000);
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:3rem;
+color:#ff2d55;
+text-shadow:0 0 20px red;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.1rem;
+max-width:600px;
+}
+
+.btn{
+margin-top:25px;
+padding:15px 30px;
+border:none;
+border-radius:50px;
+background:#ff2d55;
+color:white;
+font-size:18px;
+cursor:pointer;
+box-shadow:0 0 20px #ff2d55;
+}
+
+.timeline{
+padding:50px 20px;
+max-width:900px;
+margin:auto;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,0,0,0.2);
+padding:20px;
+border-radius:20px;
+margin:25px 0;
+backdrop-filter:blur(10px);
+}
+
+.card h2{
+color:#ff4d6d;
+margin-bottom:10px;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+padding:20px;
+}
+
+.galeria img{
+width:100%;
+border-radius:15px;
+transition:.4s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+.carta{
+padding:40px;
+text-align:center;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+font-size:18px;
+}
+
+.final{
+text-align:center;
+padding:60px 20px;
+}
+
+#sorpresa{
+padding:15px 30px;
+font-size:20px;
+border:none;
+background:#ff2d55;
+color:white;
+border-radius:50px;
+cursor:pointer;
+}
+
+.corazon{
+position:fixed;
+font-size:25px;
+animation:subir 5s linear forwards;
+pointer-events:none;
+}
+
+@keyframes subir{
+from{
+transform:translateY(100vh);
+opacity:1;
+}
+to{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<h1>❤️ vale  & Lina ❤️</h1>
+
+<p>
+Felices 9 meses mi vero 
+Desde aquel 21 de mayo de 2025 cuando escribiste tu número en mi ,
+mi vida cambió para siempre.
+</p>
+<button class="btn" onclick="iniciarHistoria()">
+❤️ Comenzar nuestra historia ❤️
+</button>
+
+
+</section>
+
+<section class="timeline" id="historia">
+
+<div class="card">
+<h2>❤️ 21 de mayo de 2025</h2>
+<p>
+El día que escribiste tu número en mi piel y comenzamos a hablar por WhatsApp.
+Sin saberlo, ese momento cambiarían nuestras vidas para siempre
+</p>
+</div>
+
+<div class="card">
+<h2>💃 14 de junio de 2025</h2>
+<p>
+Nuestra primera salida juntas. Una noche de baile a tu lado ,
+yo realmente estaba llena de nervios, me hiciste sonreir muchote .
+</p>
+</div>
+
+<div class="card">
+<h2>💋 5 de julio de 2025</h2>
+<p>
+Mi  celebracion de cumpleaños. Fuimos a jugar bolos y llegó nuestro primer beso.
+Uno de los recuerdos más especiales jijiji.
+</p>
+</div>
+
+<div class="card">
+<h2>💕 20 de septiembre de 2025</h2>
+<p>
+El día que oficialmente te convertiste en mi novia.
+Uno de los días más felices que he vivido.
+</p>
+</div>
+
+<div class="card">
+<h2>🎄 Nuestra primera Navidad</h2>
+<p>
+La primera Navidad solo las dos fuiste mi mejor compañia .
+me regalaste un  collar con tu inicial es uno de los regalos más hermosos que he recibido.
+</p>
+</div>
+
+</section>
+
+<h1 style="text-align:center;">📸 Nuestros Recuerdos</h1>
+
+<section class="galeria">
+
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+<img src="foto5.jpg">
+<img src="foto6.jpg">
+<img src="foto7.jpg">
+<img src="foto8.jpg">
+
+<img src="foto10.jpg">
+
+</section>
+
+</section>
+
+<section class="carta">
+
+<h1>💌 Para Ti Mi Amor 💌</h1>
+
+<p>
+Han pasado nueve meses desde que comenzó nuestra historia y todavía me emociono al recordar cada momento vivido contigo.
+Gracias por cada abrazo, cada beso, cada sonrisa y cada recuerdo que hemos construido juntas.
+
+Jamás imaginé que aquel número escrito  terminaría convirtiéndose en la persona más importante de mi vida.
+
+Gracias por estar conmigo, por acompañarme en mis mejores días y por darme fuerzas en los más difíciles.
+
+
+
+Te amo infinitamente, mi muñequita linda. ❤️
+</p>
+
+</section>
+
+<section class="final">
+
+<h1>✨ Gracias por estos 9 meses ✨</h1>
+
+<br>
+
+<button id="sorpresa">
+Presióname Mi Amor ❤️
+</button>
+
+<h2 id="mensaje" style="display:none;margin-top:20px;color:#ff4d6d;">
+❤️ Eres lo mejor que me ha pasado en la vida ❤️
+</h2>
+
+</section>
+
+<script>
+
+document.getElementById("sorpresa").addEventListener("click",()=>{
+
+document.getElementById("mensaje").style.display="block";
+
+for(let i=0;i<100;i++){
+
+setTimeout(()=>{
+
+const corazon=document.createElement("div");
+
+corazon.innerHTML="❤️";
+
+corazon.className="corazon";
+
+corazon.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(corazon);
+
+setTimeout(()=>{
+corazon.remove();
+},5000);
+
+},i*50);
+
+}
+
+});
+
+
+
+</script>
+<audio id="musica" loop>
+    <source src="ms.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function iniciarHistoria(){
+
+    document.getElementById("musica").play();
+
+    document.getElementById("historia").scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+</script>
+</body>
+</html>
+
